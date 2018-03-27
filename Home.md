@@ -13,7 +13,7 @@ Build and deploy a web application representing Dogs and Cats.
 ![postman_skip_signup](https://lh5.googleusercontent.com/RbsqMJ6ynaHNv19buaCa67MlAnMk5a46QcdAbOaiZzH6iEABAoXvo8G5toRx7CUem7ZC-42UADNXq2bUOZZK=w3360-h1906-rw)
 
 
-3. Close any popup window that appears that will lead you to the screen as shown below. ![postman_home](https://lh5.googleusercontent.com/ZvQC7WQNpdqvNG9S3tSoRIn6JjxROClrMSZ1cfXHljzm1aGCjV6OEeVSf3eOa7saHybzLE-Gf6kZ4w=w3360-h1978)
+3. Close any popup window that appears that will lead you to the screen as shown below. ![postman_home](http://i66.tinypic.com/24v71wz.png)
 
 4. Copy any link from the section below as it is and paste it in the textfield that says `Enter request URL`. Note the request method (GET/POST/PUT/DELETE) against each link and ensure that the same method is selected from the dropdown. Click the `Send` button to get the response. Request to get all animals for user id 2 is as follows:
 ![postman_get_request](https://lh4.googleusercontent.com/nSTf-Mdt9dN72zaMsoM2u7wElIXShEq4jUAAJa1w5VjJ0xMOwkSDbAsrDn5zqWT8x5wj6wY9E8pK0w=w3360-h1932)
